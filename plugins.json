@@ -36,5 +36,25 @@
         "description": "Viet69 catalog, search & HLS resolver plugin",
         "url": "https://raw.githubusercontent.com/liaoliaofun/NSFW/refs/heads/main/Viet69Provider.cs3",
         "name": "Viet69Provider"
+    },
+    {
+        
+        "iconUrl": "https://www.google.com/s2/favicons?domain=eporner.com&sz=%size%",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
+        "fileSize": 16094,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Custom"
+        ],
+        "tvTypes": [
+            "NSFW"
+        ],
+        "version": 1,
+        "internalName": "EpornerLtx",
+        "description": "Inkwonk LTX playlist parser for Eporner",
+        "url": "https://raw.githubusercontent.com/liaoliaofun/NSFW/refs/heads/main/EpornerLtx.cs3",
+        "name": "EpornerLtx"
     }
 ]
