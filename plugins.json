@@ -38,7 +38,6 @@
         "name": "Viet69Provider"
     },
     {
-        
         "iconUrl": "https://www.google.com/s2/favicons?domain=eporner.com&sz=%size%",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
@@ -51,7 +50,7 @@
         "tvTypes": [
             "NSFW"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "EpornerLtx",
         "description": "Inkwonk LTX playlist parser for Eporner",
         "url": "https://raw.githubusercontent.com/liaoliaofun/NSFW/refs/heads/main/EpornerLtx.cs3",
