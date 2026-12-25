@@ -13,7 +13,7 @@
         "tvTypes": [
             "NSFW"
         ],
-        "version": 1.1,
+        "version": 7,
         "internalName": "Phe69Provider",
         "description": "Phe69 catalog, search & HLS resolver plugin",
         "url": "https://raw.githubusercontent.com/liaoliaofun/NSFW/refs/heads/main/Phe69Provider.cs3",
