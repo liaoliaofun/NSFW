@@ -1,7 +1,7 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=phe69.shop&sz=%size%",
-        "apiVersion": 1,
+        "apiVersion": 1.1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
         "fileSize": 36591,
         "status": 1,
@@ -20,7 +20,7 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=viet69.be&sz=%size%",
-        "apiVersion": 1,
+        "apiVersion": 1.0,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
         "fileSize": 36591,
         "status": 1,
