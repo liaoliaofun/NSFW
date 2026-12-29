@@ -55,5 +55,21 @@
         "description": "Inkwonk LTX playlist parser for Eporner",
         "url": "https://raw.githubusercontent.com/liaoliaofun/NSFW/refs/heads/main/EpornerLtx.cs3",
         "name": "EpornerLtx"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=sextb.net&sz=%size%",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/local/SEXTB-CloudStream4",
+        "fileSize": 25632,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            
+        ],
+        "version": 1,
+        "internalName": "Sextb",
+        "description": "SEXTB catalog and playback plugin",
+        "url": "https://raw.githubusercontent.com/liaoliaofun/NSFW/refs/heads/main/Sextb.cs3",
+        "name": "Sextb"
     }
 ]
