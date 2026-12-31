@@ -31,7 +31,7 @@
         "tvTypes": [
             "NSFW"
         ],
-        "version": 2,
+        "version": 1,
         "internalName": "Viet69Provider",
         "description": "Viet69 catalog, search & HLS resolver plugin",
         "url": "https://raw.githubusercontent.com/liaoliaofun/NSFW/refs/heads/main/Viet69Provider.cs3",
